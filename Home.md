@@ -7,10 +7,7 @@ This page explains how to get your computer set up for the project. You will ins
 Install the following development tools. Links are provided with instructions for Mac, Linux, and Windows. These tools are required to build and run the application locally.
 
 - [Node and npm ](https://nodejs.org/en/)
-- Java 8 (via OpenJDK8)
-  - [Windows](https://adoptopenjdk.net/installation.html#x32_win-jdk)
-  - [Mac (using Brew)](https://github.com/AdoptOpenJDK/homebrew-openjdk)
-  - [Linux](https://openjdk.java.net/install/)
+- [Java 8](https://adoptium.net/temurin/releases?version=8) (There's an OS selector on the left/)
 - [Maven 3](https://www.baeldung.com/install-maven-on-windows-linux-mac)
 - [Git](https://help.github.com/en/github/getting-started-with-github/set-up-git)
 
